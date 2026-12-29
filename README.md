@@ -49,3 +49,13 @@ Je transforme des besoins concrets en produits numériques élégants, fiables e
 - E-mail : eugeneushindi7@gmail.com
 - GitHub : https://github.com/eugeneushindi7-ziri
 - Portfolio : https://eugene.actuhome.com/
+
+### Configuration de l'envoi du formulaire
+
+Le formulaire envoie les messages depuis une fonction Vercel via Resend. Configurer les variables suivantes dans les paramètres Vercel du projet, pour l'environnement Production :
+
+- `RESEND_API_KEY` : clé API Resend, à conserver comme variable secrète.
+- `CONTACT_TO_EMAIL` : adresse qui reçoit les messages du formulaire.
+- `CONTACT_FROM_EMAIL` : expéditeur vérifié dans Resend, par exemple `Portfolio <contact@votre-domaine.com>`.
+
+Redéployer le projet après avoir ajouté ou modifié ces variables. Sans cette configuration, le formulaire affiche une erreur et ne prétend pas que le message a été envoyé.
