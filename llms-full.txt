@@ -2,15 +2,11 @@
 
 ## Présentation
 
-Ushindi Zirimwabagabo Eugene, aussi appelé Eugene Ushindi ou Eugène, est un développeur full-stack passionné par la technologie et étudiant en L2 Génie Logiciel. Il transforme des idées en solutions digitales modernes, utiles et accessibles.
+Ushindi Zirimwabagabo Eugene, aussi appelé Eugene Ushindi ou Eugène, est un développeur full-stack et entrepreneur technologique basé à Goma, en République démocratique du Congo. Il conçoit des produits numériques élégants, fiables et utiles, de la première idée à la mise en ligne.
 
 ## Objectif
 
 Créer des applications web et mobiles fiables, utiles et bien conçues, avec une attention particulière à l'expérience utilisateur, à la maintenabilité du code et à la performance.
-
-## Formation
-
-Étudiant en L2 Génie Logiciel.
 
 ## Compétences techniques
 

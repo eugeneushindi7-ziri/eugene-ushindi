@@ -1,6 +1,6 @@
 # Portfolio de Ushindi Zirimwabagabo Eugene
 
-Portfolio officiel de **Ushindi Zirimwabagabo Eugene**, développeur full-stack et étudiant en L2 Génie Logiciel.
+Portfolio officiel de **Ushindi Zirimwabagabo Eugene**, développeur full-stack et entrepreneur technologique basé à Goma, en République démocratique du Congo.
 
 ## Site officiel
 
@@ -8,7 +8,7 @@ https://eugene.actuhome.com/
 
 ## Présentation
 
-Je transforme des idées en solutions digitales modernes, utiles et accessibles. Ce portfolio présente mon identité, mes compétences techniques, mes projets, les services que je propose et mes informations de contact.
+Je transforme des besoins concrets en produits numériques élégants, fiables et utiles — de la première idée à la mise en ligne. Je construis depuis l'Afrique des solutions pensées pour leurs utilisateurs et conçues pour rayonner au-delà des frontières.
 
 ## Compétences
 

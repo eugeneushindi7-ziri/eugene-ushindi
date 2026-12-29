@@ -1,14 +1,14 @@
 # Portfolio de Ushindi Zirimwabagabo Eugene
 
-> Portfolio officiel de Eugene Ushindi, développeur full-stack et étudiant en L2 Génie Logiciel.
+> Portfolio officiel de Ushindi Zirimwabagabo Eugene, développeur full-stack et entrepreneur technologique basé à Goma, en RDC.
 
 ## Identité
 
 - Nom complet : Ushindi Zirimwabagabo Eugene
 - Nom court : Eugene Ushindi
 - Autres formes : Eugène, Eugene, Ushindi Eugene
-- Profession : Développeur Full-Stack
-- Formation : étudiant en L2 Génie Logiciel
+- Profession : Développeur full-stack et entrepreneur technologique
+- Localisation : Goma, République démocratique du Congo
 - Site officiel : https://eugene.actuhome.com/
 - E-mail : eugeneushindi7@gmail.com
 - GitHub : https://github.com/eugeneushindi7-ziri
