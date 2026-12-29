@@ -1,0 +1,44 @@
+# Portfolio de Ushindi Zirimwabagabo Eugene
+
+> Portfolio officiel de Eugene Ushindi, développeur full-stack et étudiant en L2 Génie Logiciel.
+
+## Identité
+
+- Nom complet : Ushindi Zirimwabagabo Eugene
+- Nom court : Eugene Ushindi
+- Autres formes : Eugène, Eugene, Ushindi Eugene
+- Profession : Développeur Full-Stack
+- Formation : étudiant en L2 Génie Logiciel
+- Site officiel : https://eugene.actuhome.com/
+- E-mail : eugeneushindi7@gmail.com
+- GitHub : https://github.com/eugeneushindi7-ziri
+
+## Compétences
+
+JavaScript, TypeScript, React, Next.js, Node.js, Express.js, PostgreSQL, MySQL, Supabase, Python, Dart, Flutter, React Native, UI/UX, Tailwind CSS, Git, GitHub, API REST, Docker, Vercel et déploiement cloud.
+
+## Services
+
+- Interfaces web responsives
+- Applications web full-stack
+- API REST
+- Modélisation de bases de données
+- Intégration UI/UX
+- Applications mobiles avec Flutter ou React Native
+- Déploiement Vercel
+- Solutions digitales sur mesure
+
+## Projets
+
+- ActuHome : plateforme immobilière en République démocratique du Congo
+- Studio Drop
+- Système scolaire
+- Développement plateforme Immopro
+- Project qgeii
+- Altrion Manager
+- Manage
+- Management
+
+## Contact
+
+Pour toute proposition de projet, collaboration ou recrutement, écrire à eugeneushindi7@gmail.com.

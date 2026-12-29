@@ -1,0 +1,50 @@
+# Ushindi Zirimwabagabo Eugene — Profil complet
+
+## Présentation
+
+Ushindi Zirimwabagabo Eugene, aussi appelé Eugene Ushindi ou Eugène, est un développeur full-stack passionné par la technologie et étudiant en L2 Génie Logiciel. Il transforme des idées en solutions digitales modernes, utiles et accessibles.
+
+## Objectif
+
+Créer des applications web et mobiles fiables, utiles et bien conçues, avec une attention particulière à l'expérience utilisateur, à la maintenabilité du code et à la performance.
+
+## Formation
+
+Étudiant en L2 Génie Logiciel.
+
+## Compétences techniques
+
+- Frontend : HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, UI/UX
+- Backend : Node.js, Express.js, API REST, Python
+- Bases de données : PostgreSQL, MySQL, Supabase
+- Mobile : Dart, Flutter, React Native
+- Outils : Git, GitHub, VS Code, Docker
+- Cloud et déploiement : Vercel, technologies cloud
+
+## Services proposés
+
+- Conception et développement d'interfaces web responsives
+- Développement d'applications full-stack
+- Création d'API REST
+- Modélisation et intégration de bases de données
+- Design UI/UX
+- Développement d'applications mobiles
+- Déploiement d'applications web
+- Solutions digitales sur mesure
+
+## Projets cités
+
+- ActuHome : plateforme immobilière en République démocratique du Congo pour maisons, appartements et parcelles à louer ou à vendre
+- Studio Drop
+- Système scolaire
+- Développement plateforme Immopro
+- Project qgeii
+- Altrion Manager
+- Manage
+- Management
+
+## Informations de contact
+
+- Site officiel : https://eugene.actuhome.com/
+- E-mail : eugeneushindi7@gmail.com
+- GitHub : https://github.com/eugeneushindi7-ziri
