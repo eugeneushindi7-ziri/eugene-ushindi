@@ -63,19 +63,22 @@ module.exports = async function contactHandler(req, res) {
   const subject = typeof payload.subject === "string" ? payload.subject.trim() : "";
   const message = typeof payload.message === "string" ? payload.message.trim() : "";
 
-  if (
-    name.length < 2 ||
-    name.length > 80 ||
-    email.length > 160 ||
-    !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ||
-    subject.length < 2 ||
-    subject.length > 120 ||
-    message.length < 10 ||
-    message.length > 4000
-  ) {
+  const validationErrors = [];
+  if (!name || name.length > 80) validationErrors.push("Le nom est obligatoire (80 caractères maximum).");
+  if (email.length > 160 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    validationErrors.push("Saisissez une adresse e-mail valide.");
+  }
+  if (!subject || subject.length > 120) {
+    validationErrors.push("Le sujet est obligatoire (120 caractères maximum).");
+  }
+  if (!message || message.length > 4000) {
+    validationErrors.push("Le message est obligatoire (4000 caractères maximum).");
+  }
+
+  if (validationErrors.length) {
     return respond(res, 422, {
       ok: false,
-      message: "Vérifiez votre nom, votre e-mail, le sujet et le message.",
+      message: validationErrors.join(" "),
     });
   }
 
